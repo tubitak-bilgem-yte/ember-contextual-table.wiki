@@ -1,5 +1,3 @@
-Home PAGE:
-
 ember-contextual-table is an addon developed based on [Open/Closed principle](https://en.wikipedia.org/wiki/Open/closed_principle) thanks to rocking Contextual Components concept of Ember.
 
 The main idea behind developing yet another ember table is to avoid static column definition declarations within component.js files (hence inevitable usage of component helper within addon code to create components of developers dynamically at runtime) and give freedom to developers for customization via using contextual-table in block form.
@@ -75,4 +73,4 @@ Paging/pagination is one of many features offered by various table components; h
 
 Data paginator component provided inside this addon can be used to create a paginator and the same data table definition in the simple example can be used to create a paginated table. Pager component provides functionality to traverse among pages.
 
-Note that visual representation of examples provided in this documentation can be reached at our [demo page](https://tubitak-bilgem-yte.github.io/ember-contextual-table/dist/index.html); you can also check out source code for examples from [demo page](https://github.com/tubitak-bilgem-yte/ember-contextual-table-demo).
+Note that visual representation of examples provided in this documentation can be reached at our [demo page](https://tubitak-bilgem-yte.github.io/ember-contextual-table/dist/index.html); you can also check out source code for examples from [demo repository](https://github.com/tubitak-bilgem-yte/ember-contextual-table-demo).
